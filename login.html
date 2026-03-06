@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    
+<head>
+<meta name="author" content="Victor lucas">
+<meta charset="UTF-8">
+<title>Login - Pet Shop</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f2f2f2;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.login{
+background:white;
+padding:30px;
+border-radius:10px;
+width:300px;
+}
+
+input{
+width:100%;
+padding:10px;
+margin-top:10px;
+}
+
+button{
+width:100%;
+padding:10px;
+margin-top:15px;
+cursor:pointer;
+}
+
+</style>
+
+<script>
+
+function login(){
+
+let usuario = document.getElementById("usuario").value
+let senha = document.getElementById("senha").value
+
+if(usuario==="admin" && senha==="1234"){
+
+localStorage.setItem("logado","sim")
+
+window.location="index.html"
+
+}
+else{
+
+alert("Login inválido")
+
+}
+
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="login">
+
+<h2>Login</h2>
+
+<input type="text" id="usuario" placeholder="Usuário">
+
+<input type="password" id="senha" placeholder="Senha">
+
+<button onclick="login()">Entrar</button>
+
+</div>
+
+</body>
+</html>

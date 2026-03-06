@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  
+<head>
+
+<meta charset="UTF-8">
+<meta name="author" content="Victor lucas">
+<title>Sistema Pet Shop</title>
+
+<style>
+
+body{
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+iframe{
+  width: 100%;
+  height: 100vh;
+  border: none;
+}
+
+</style>
+
+<script>
+
+let logado = localStorage.getItem("logado")
+
+if(logado!="sim"){
+window.location="login.html"
+}
+
+</script>
+
+</head>
+
+<body>
+
+<iframe name="principal" src="conteudo.html"></iframe>
+
+</body>
+</body>
+</html>

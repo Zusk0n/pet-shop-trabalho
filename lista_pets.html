@@ -1,0 +1,41 @@
+<h2>Pets Cadastrados</h2>
+
+<table border="2">
+
+<thead>
+
+<tr>
+<th>Nome</th>
+<th>Espécie</th>
+<th>Sexo</th>
+</tr>
+
+</thead>
+
+<tbody id="tabelaPets">
+    <li><a href="conteudo.html" target="principal">PÁGINA INICIAL</a></li>
+
+</tbody>
+
+</table>
+
+<script>
+
+let pets = JSON.parse(localStorage.getItem("pets")) || []
+
+let tabela = document.getElementById("tabelaPets")
+
+pets.forEach(function(p){
+
+tabela.innerHTML += `
+<tr>
+
+<td>${p.nome}</td>
+<td>${p.especie}</td>
+<td>${p.sexo}</td>
+</tr>
+`
+
+})
+
+</script>
